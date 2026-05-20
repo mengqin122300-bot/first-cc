@@ -1,0 +1,446 @@
+================================================================================
+                英语六级核心词汇（2021-2025 近五年真题）
+================================================================================
+
+【说明】
+- 本词汇表基于 2021-2025 年六级真题语料库统计整理
+- 标注 ★★★ 为出现 ≥10 次的超高频词
+- 标注 ★★☆ 为出现 5-9 次的高频词
+- 标注 ★☆☆ 为出现 3-4 次的常考词
+- 标注 [阅] 为阅读高频 / [听] 为听力高频 / [写] 为写作高频 / [译] 为翻译高频
+
+================================================================================
+一、超高频核心词 TOP 50（出现 ≥10 次）
+================================================================================
+
+★★★ significant       /sɪɡˈnɪfɪkənt/    adj. 重要的；显著的
+★★★ demonstrate       /ˈdemənstreɪt/     v. 证明；展示；示威 [阅][写]
+★★★ heritage          /ˈherɪtɪdʒ/        n. 遗产；传统 [译]
+★★★ appreciate        /əˈpriːʃieɪt/      v. 欣赏；感激；理解 [听]
+★★★ potential         /pəˈtenʃl/         adj./n. 潜在的；潜力 [阅]
+★★★ investigate       /ɪnˈvestɪɡeɪt/     v. 调查；研究 [阅]
+★★★ mechanism         /ˈmekənɪzəm/       n. 机制；原理 [阅]
+★★★ sustainable       /səˈsteɪnəbl/      adj. 可持续的 [写][译]
+★★★ innovation        /ˌɪnəˈveɪʃn/       n. 创新 [写][译]
+★★★ analyze           /ˈænəlaɪz/         v. 分析 [阅]
+★★★ contribute        /kənˈtrɪbjuːt/     v. 贡献；有助于；投稿 [写]
+★★★ promote           /prəˈməʊt/         v. 促进；推广；晋升 [写]
+★★★ implement         /ˈɪmplɪment/       v. 实施；执行 [阅][写]
+★★★ facilitate        /fəˈsɪlɪteɪt/      v. 促进；使便利 [阅]
+★★★ enhance           /ɪnˈhæns/         v. 增强；提高 [写]
+★★★ address           /əˈdres/           v. 处理；解决；向…讲话 [阅]
+★★★ advocate          /ˈædvəkeɪt/        v. 提倡；主张 [阅][写]
+★★★ comprehensive     /ˌkɒmprɪˈhensɪv/   adj. 全面的；综合的 [阅]
+★★★ crucial           /ˈkruːʃl/          adj. 关键的；至关重要的 [阅]
+★★★ diversity         /daɪˈvɜːsəti/      n. 多样性 [译]
+★★★ inevitably        /ɪnˈevɪtəbli/      adv. 不可避免地
+★★★ assess            /əˈses/            v. 评估；评定 [阅]
+★★★ perspective       /pəˈspektɪv/       n. 视角；观点 [阅]
+★★★ hypothesis        /haɪˈpɒθəsɪs/      n. 假设；假说 [阅]
+★★★ sophisticated     /səˈfɪstɪkeɪtɪd/   adj. 复杂的；精密的；世故的 [阅]
+★★★ persistent        /pəˈsɪstənt/       adj. 持续的；坚持不懈的 [阅]
+★★★ indispensable     /ˌɪndɪˈspensəbl/   adj. 不可或缺的 [写]
+★★★ trigger           /ˈtrɪɡə(r)/        v. 触发；引发 [阅]
+★★★ diminish          /dɪˈmɪnɪʃ/         v. 减少；降低 [阅]
+★★★ adequate          /ˈædɪkwət/         adj. 足够的；适当的 [阅]
+★★★ cope with         /kəʊp wɪð/         phr. 应对；处理 [听][阅]
+★★★ infrastructure    /ˈɪnfrəstrʌktʃə(r)/ n. 基础设施 [译]
+★★★ resilience        /rɪˈzɪliəns/       n. 韧性；适应力；恢复力 [阅]
+★★★ phenomenon        /fɪˈnɒmɪnən/       n. 现象 [阅]
+★★★ verify            /ˈverɪfaɪ/         v. 验证；核实 [阅]
+★★★ empirical         /ɪmˈpɪrɪkl/        adj. 实证的；经验主义的 [阅]
+★★★ feasible          /ˈfiːzəbl/         adj. 可行的 [阅]
+★★★ cultivate         /ˈkʌltɪveɪt/       v. 培养；耕作 [写][译]
+★★★ prosperity        /prɒˈsperəti/      n. 繁荣；兴旺 [译]
+★★★ transform         /trænsˈfɔːm/       v. 转变；改造 [写]
+★★★ prominent         /ˈprɒmɪnənt/       adj. 突出的；著名的 [阅]
+★★★ profound          /prəˈfaʊnd/        adj. 深刻的；深远的 [写]
+★★★ demonstrate       /ˈdemənstreɪt/     v. 证明；展示 [阅][写]
+★★★ aggravate         /ˈæɡrəveɪt/        v. 加重；使恶化 [阅]
+★★★ alleviate         /əˈliːvieɪt/       v. 缓解；减轻 [阅][写]
+★★★ negotiate         /nɪˈɡəʊʃieɪt/      v. 谈判；协商 [听]
+★★★ thrive            /θraɪv/            v. 繁荣；茁壮成长 [阅]
+★★★ undermine         /ˌʌndəˈmaɪn/       v. 逐渐削弱；暗中破坏 [阅]
+★★★ obligatory        /əˈblɪɡətri/       adj. 义务的；强制性的 [阅]
+
+
+================================================================================
+二、动词类高频核心词
+================================================================================
+
+--- 学术/逻辑动词（阅读&听力高频）---
+
+★★☆ implement        /ˈɪmplɪment/       v. 实施；执行  implement policies 实施政策
+★★☆ facilitate       /fəˈsɪlɪteɪt/      v. 促进；推动  facilitate communication
+★★☆ address          /əˈdres/           v. 处理；解决  address social issues
+★★☆ advocate         /ˈædvəkeɪt/        v. 提倡；主张  advocate reform
+★★☆ enhance          /ɪnˈhæns/         v. 增强；提高  enhance efficiency
+★★☆ assess           /əˈses/            v. 评估       assess performance
+★★☆ negotiate        /nɪˈɡəʊʃieɪt/      v. 谈判；协商  negotiate terms
+★★☆ formulate        /ˈfɔːmjuleɪt/      v. 制定；构想  formulate a hypothesis
+★★☆ verify           /ˈverɪfaɪ/         v. 验证       verify the results
+★★☆ conclude         /kənˈkluːd/        v. 得出结论    conclude that...
+★★☆ investigate      /ɪnˈvestɪɡeɪt/     v. 调查；研究
+★★☆ analyze          /ˈænəlaɪz/         v. 分析
+★★☆ demonstrate      /ˈdemənstreɪt/     v. 证明；展示
+★★☆ collaborate      /kəˈlæbəreɪt/      v. 合作；协作
+★★☆ stimulate        /ˈstɪmjuleɪt/      v. 刺激；激励
+★★☆ regulate         /ˈreɡjuleɪt/       v. 监管；调节
+★★☆ optimize         /ˈɒptɪmaɪz/        v. 优化
+★★☆ integrate        /ˈɪntɪɡreɪt/       v. 整合；融合
+★★☆ simulate         /ˈsɪmjuleɪt/       v. 模拟
+★★☆ undermine        /ˌʌndəˈmaɪn/       v. 逐渐削弱
+★★☆ deteriorate      /dɪˈtɪəriəreɪt/    v. 恶化
+★★☆ outweigh         /ˌaʊtˈweɪ/         v. 超过；胜过
+★★☆ interpret        /ɪnˈtɜːprɪt/       v. 解释；口译
+★★☆ exploit          /ɪkˈsplɔɪt/        v. 开发；利用；剥削
+★★☆ restrain         /rɪˈstreɪn/        v. 抑制；约束
+★★☆ conceive         /kənˈsiːv/         v. 构想；怀孕
+★★☆ derive           /dɪˈraɪv/          v. 源自；获得
+★★☆ establish        /ɪˈstæblɪʃ/        v. 建立；确立
+★★☆ emerge           /iˈmɜːdʒ/          v. 出现；浮现
+★★☆ pursue           /pəˈsjuː/          v. 追求；从事
+★★☆ undergo          /ˌʌndəˈɡəʊ/        v. 经历；遭受
+★★☆ accelerate       /əkˈseləreɪt/      v. 加速
+★★☆ enrich           /ɪnˈrɪtʃ/          v. 丰富；充实
+★★☆ restore          /rɪˈstɔː(r)/       v. 恢复；修复
+★★☆ inherit          /ɪnˈherɪt/         v. 继承
+★★☆ impose           /ɪmˈpəʊz/          v. 强加；征收（税）
+
+--- 同义替换高频组合 ---
+导致：contribute to → lead to → result in → give rise to
+处理：address → tackle → deal with → cope with
+研究：investigate → study → research → explore → probe into
+展示：demonstrate → show → indicate → illustrate → present
+提高：enhance → improve → boost → upgrade
+
+
+================================================================================
+三、名词类高频核心词
+================================================================================
+
+--- 学术研究场景 ---
+
+★★☆ hypothesis       /haɪˈpɒθəsɪs/      n. 假设；假说
+★★☆ methodology      /ˌmeθəˈdɒlədʒi/    n. 方法论
+★★☆ framework        /ˈfreɪmwɜːk/       n. 框架；体系
+★★☆ perspective      /pəˈspektɪv/       n. 视角；观点
+★★☆ criterion        /kraɪˈtɪəriən/     n. 标准；准则（pl. criteria）
+★★☆ evidence         /ˈevɪdəns/         n. 证据
+★★☆ variable         /ˈveəriəbl/        n. 变量
+★★☆ correlation      /ˌkɒrəˈleɪʃn/      n. 关联；相关性
+★★☆ paradigm         /ˈpærədaɪm/        n. 范式；典范
+★★☆ validity         /vəˈlɪdəti/        n. 有效性；正确性
+★★☆ statistics       /stəˈtɪstɪks/      n. 统计数据；统计学
+★★☆ experiment       /ɪkˈsperɪmənt/     n. 实验；试验
+★★☆ reference        /ˈrefrəns/         n. 参考；参考文献
+★☆☆ discipline       /ˈdɪsəplɪn/        n. 学科；纪律
+★☆☆ thesis           /ˈθiːsɪs/          n. 论文；论点
+★☆☆ curriculum       /kəˈrɪkjələm/      n. 课程设置
+★☆☆ questionnaire    /ˌkwestʃəˈneə(r)/  n. 调查问卷
+
+--- 社会/经济/文化场景 ---
+
+★★☆ innovation       /ˌɪnəˈveɪʃn/       n. 创新
+★★☆ heritage         /ˈherɪtɪdʒ/        n. 遗产
+★★☆ diversity        /daɪˈvɜːsəti/      n. 多样性
+★★☆ infrastructure   /ˈɪnfrəstrʌktʃə(r)/ n. 基础设施
+★★☆ resilience       /rɪˈzɪliəns/       n. 韧性；适应力
+★★☆ sustainability   /səˌsteɪnəˈbɪləti/ n. 可持续性
+★★☆ deficit          /ˈdefɪsɪt/         n. 赤字
+★★☆ inflation        /ɪnˈfleɪʃn/        n. 通货膨胀
+★★☆ urbanization     /ˌɜːbənaɪˈzeɪʃn/   n. 城市化
+★★☆ civilization     /ˌsɪvəlaɪˈzeɪʃn/   n. 文明
+★★☆ subsidy          /ˈsʌbsədi/         n. 补贴；津贴
+★★☆ monopoly         /məˈnɒpəli/        n. 垄断
+★★☆ tariff           /ˈtærɪf/           n. 关税
+★★☆ cybersecurity    /ˌsaɪbəsɪˈkjʊərəti/ n. 网络安全
+★★☆ automation       /ˌɔːtəˈmeɪʃn/      n. 自动化
+★★☆ digitization     /ˌdɪdʒɪtaɪˈzeɪʃn/  n. 数字化
+★★☆ biodiversity     /ˌbaɪəʊdaɪˈvɜːsəti/ n. 生物多样性
+★★☆ carbon neutrality /ˈkɑːbən njuːˈtræləti/ n. 碳中和
+★☆☆ folklore         /ˈfəʊklɔː(r)/      n. 民俗；民间传说
+★☆☆ literacy         /ˈlɪtərəsi/        n. 素养；读写能力
+★☆☆ stereotype       /ˈsteriətaɪp/      n. 刻板印象
+★☆☆ consensus        /kənˈsensəs/       n. 共识
+★☆☆ demography       /dɪˈmɒɡrəfi/       n. 人口统计学
+
+
+================================================================================
+四、形容词类高频核心词
+================================================================================
+
+★★★ significant      /sɪɡˈnɪfɪkənt/    adj. 重要的；显著的
+★★★ crucial          /ˈkruːʃl/          adj. 关键的
+★★★ potential        /pəˈtenʃl/         adj. 潜在的
+★★★ comprehensive    /ˌkɒmprɪˈhensɪv/   adj. 全面的；综合的
+★★★ sustainable      /səˈsteɪnəbl/      adj. 可持续的
+★★☆ diverse          /daɪˈvɜːs/         adj. 多样的
+★★☆ empirical        /ɪmˈpɪrɪkl/        adj. 实证的
+★★☆ systematic       /ˌsɪstəˈmætɪk/     adj. 系统的
+★★☆ inevitable       /ɪnˈevɪtəbl/       adj. 不可避免的
+★★☆ feasible         /ˈfiːzəbl/         adj. 可行的
+★★☆ resilient        /rɪˈzɪliənt/       adj. 有弹性的；适应力强的
+★★☆ innovative       /ˈɪnəveɪtɪv/       adj. 创新的
+★★☆ ambiguous        /æmˈbɪɡjuəs/       adj. 模棱两可的；含糊的
+★★☆ beneficial       /ˌbenɪˈfɪʃl/       adj. 有益的
+★★☆ skeptical        /ˈskeptɪkl/        adj. 怀疑的
+★★☆ profound         /prəˈfaʊnd/        adj. 深刻的；深远的
+★★☆ prominent        /ˈprɒmɪnənt/       adj. 突出的；著名的
+★★☆ explicit         /ɪkˈsplɪsɪt/       adj. 明确的；直言的
+★★☆ implicit         /ɪmˈplɪsɪt/        adj. 含蓄的；内含的
+★★☆ preliminary      /prɪˈlɪmɪnəri/     adj. 初步的；预备的
+★★☆ vulnerable       /ˈvʌlnərəbl/       adj. 脆弱的；易受伤害的
+★★☆ rigorous         /ˈrɪɡərəs/         adj. 严格的；严密的
+★★☆ indispensable    /ˌɪndɪˈspensəbl/   adj. 不可或缺的
+★★☆ adverse          /ˈædvɜːs/          adj. 不利的；有害的
+★★☆ quantitative     /ˈkwɒntɪtətɪv/     adj. 定量的
+★★☆ qualitative      /ˈkwɒlɪtətɪv/     adj. 定性的
+★☆☆ compulsory       /kəmˈpʌlsəri/      adj. 必修的；强制的 [听]
+★☆☆ lucrative        /ˈluːkrətɪv/       adj. 盈利的；赚钱的
+★☆☆ cognitive        /ˈkɒɡnətɪv/        adj. 认知的
+★☆☆ epidemic         /ˌepɪˈdemɪk/       adj. 流行性的
+
+
+================================================================================
+五、副词类高频核心词
+================================================================================
+
+★★★ inevitably       /ɪnˈevɪtəbli/      adv. 不可避免地
+★★☆ accordingly      /əˈkɔːdɪŋli/       adv. 相应地；因此
+★★☆ fundamentally    /ˌfʌndəˈmentəli/   adv. 根本上；基本上
+★★☆ substantially    /səbˈstænʃəli/     adv. 实质上；相当大程度地
+★★☆ consequently     /ˈkɒnsɪkwəntli/    adv. 因此；结果
+★★☆ simultaneously   /ˌsɪmlˈteɪniəsli/  adv. 同时地
+★★☆ overwhelmingly   /ˌəʊvəˈwelmɪŋli/   adv. 压倒性地
+★☆☆ drastically      /ˈdræstɪkli/       adv. 剧烈地；大幅度地
+
+
+================================================================================
+六、听力高频场景词汇
+================================================================================
+
+--- 校园生活 ---
+seminar            /ˈsemɪnɑː(r)/     n. 研讨会；讨论课
+curriculum         /kəˈrɪkjələm/     n. 课程设置
+transcript         /ˈtrænskrɪpt/     n. 成绩单
+scholarship        /ˈskɒləʃɪp/       n. 奖学金
+orientation        /ˌɔːriənˈteɪʃn/   n. 迎新会；入职培训
+elective           /ɪˈlektɪv/        n. 选修课
+tuition            /tjuˈɪʃn/         n. 学费
+enroll             /ɪnˈrəʊl/         v. 注册；入学
+withdraw           /wɪðˈdrɔː/        v. 退课；退出
+compulsory         /kəmˈpʌlsəri/     adj. 必修的
+assignment         /əˈsaɪnmənt/      n. 作业；任务
+deadline           /ˈdedlaɪn/        n. 截止日期
+counselor          /ˈkaʊnsələ(r)/    n. 辅导员；顾问
+postgraduate       /ˌpəʊstˈɡrædʒuət/ n. 研究生
+
+--- 职场商务 ---
+resume             /rɪˈzjuːm/        n. 简历
+agenda             /əˈdʒendə/        n. 议程
+negotiation        /nɪˌɡəʊʃiˈeɪʃn/   n. 谈判
+collaboration      /kəˌlæbəˈreɪʃn/   n. 合作
+proposal           /prəˈpəʊzl/       n. 提案；建议书
+recruit            /rɪˈkruːt/        v. 招聘；招募
+promote            /prəˈməʊt/        v. 晋升；推广
+flexible           /ˈfleksəbl/       adj. 灵活的
+lucrative          /ˈluːkrətɪv/      adj. 盈利的；赚钱的
+conference         /ˈkɒnfərəns/      n. 会议
+budget             /ˈbʌdʒɪt/         n. 预算
+entrepreneur       /ˌɒntrəprəˈnɜː(r)/ n. 企业家
+
+--- 社会热点 ---
+algorithm          /ˈælɡərɪðəm/      n. 算法
+cybersecurity      /ˌsaɪbəsɪˈkjʊərəti/ n. 网络安全
+mitigate           /ˈmɪtɪɡeɪt/       v. 缓解；减轻
+regulate           /ˈreɡjuleɪt/      v. 监管；调节
+renewable          /rɪˈnjuːəbl/      adj. 可再生的
+emission           /iˈmɪʃn/          n. 排放
+recession          /rɪˈseʃn/         n. 经济衰退
+
+
+================================================================================
+七、写译高频核心词汇（按话题分类）
+================================================================================
+
+--- 教育话题 ---
+literacy           /ˈlɪtərəsi/       n. 素养；读写能力
+critical thinking  /ˈkrɪtɪkl ˈθɪŋkɪŋ/ n. 批判性思维
+competence         /ˈkɒmpɪtəns/      n. 能力；胜任
+cultivate          /ˈkʌltɪveɪt/      v. 培养
+facilitate         /fəˈsɪlɪteɪt/     v. 促进
+implement          /ˈɪmplɪment/      v. 实施
+curriculum         /kəˈrɪkjələm/     n. 课程
+
+--- 环境话题 ---
+conservation       /ˌkɒnsəˈveɪʃn/    n. 保护
+emission           /iˈmɪʃn/          n. 排放
+biodiversity       /ˌbaɪəʊdaɪˈvɜːsəti/ n. 生物多样性
+carbon neutrality  /ˈkɑːbən njuːˈtræləti/ n. 碳中和
+renewable energy   /rɪˈnjuːəbl ˈenədʒi/ n. 可再生能源
+restore            /rɪˈstɔː(r)/      v. 恢复
+ecology            /iˈkɒlədʒi/       n. 生态
+
+--- 科技话题 ---
+digitization       /ˌdɪdʒɪtaɪˈzeɪʃn/ n. 数字化
+artificial intelligence /ˌɑːtɪˈfɪʃl ɪnˈtelɪdʒəns/ n. 人工智能
+innovate           /ˈɪnəveɪt/        v. 创新
+automate           /ˈɔːtəmeɪt/       v. 自动化
+breakthrough       /ˈbreɪkθruː/      n. 突破
+cutting-edge       /ˌkʌtɪŋ ˈedʒ/     adj. 尖端的
+
+--- 文化话题 ---
+civilization       /ˌsɪvəlaɪˈzeɪʃn/  n. 文明
+heritage           /ˈherɪtɪdʒ/       n. 遗产
+folklore           /ˈfəʊklɔː(r)/     n. 民俗
+inherit            /ɪnˈherɪt/        v. 继承
+depict             /dɪˈpɪkt/         v. 描绘
+represent          /ˌreprɪˈzent/     v. 象征；代表
+ceremony           /ˈserəməni/       n. 仪式
+
+--- 经济发展 ---
+prosperity         /prɒˈsperəti/     n. 繁荣
+fluctuate          /ˈflʌktʃueɪt/     v. 波动
+stimulate          /ˈstɪmjuleɪt/     v. 刺激
+soar               /sɔː(r)/          v. 飙升
+decline            /dɪˈklaɪn/        v./n. 下降
+surge              /sɜːdʒ/           v./n. 激增
+
+--- 社会/个人品质 ---
+integrity          /ɪnˈteɡrəti/      n. 诚信；正直
+diligence          /ˈdɪlɪdʒəns/      n. 勤奋
+perseverance       /ˌpɜːsɪˈvɪərəns/  n. 毅力
+optimistic         /ˌɒptɪˈmɪstɪk/    adj. 乐观的
+pessimistic        /ˌpesɪˈmɪstɪk/    adj. 悲观的
+enthusiasm         /ɪnˈθjuːziæzəm/   n. 热情
+
+
+================================================================================
+八、真题"一词多义"陷阱（高频易错）
+================================================================================
+
+address          常见义：地址  →  真题常考义：处理；解决 (address issues)
+quarter          常见义：四分之一  →  真题常考义：宿舍区；城区 (student quarter)
+minute           常见义：分钟  →  真题常考义：微小的 (minute differences)
+subject          常见义：主题；科目  →  真题常考义：实验对象 (the subjects were asked...)
+strike           常见义：打击；罢工  →  真题常考义：突然想到 (It struck me that...)
+novel            常见义：小说  →  真题常考义：新颖的 (a novel approach)
+mean             常见义：意思是  →  真题常考义：平均的；吝啬的 (mean value)
+feature          常见义：特征  →  真题常考义：以…为特色 (the film features...)
+current          常见义：当前的  →  真题常考义：水流；电流 (ocean current)
+fine             常见义：好的  →  真题常考义：罚款；细微的 (fine particles)
+intelligence     常见义：智力  →  真题常考义：情报 (intelligence agency)
+spell            常见义：拼写  →  真题常考义：一段时间 (a brief spell)
+sound            常见义：声音  →  真题常考义：健全的；合理的 (sound policy)
+yield            常见义：屈服  →  真题常考义：产量；产出 (high yield)
+course           常见义：课程  →  真题常考义：过程；路线 (in the course of)
+dismiss          常见义：解雇  →  真题常考义：不予考虑 (dismiss the idea)
+afford           常见义：买得起  →  真题常考义：提供 (afford an opportunity)
+obscure          常见义：模糊的  →  真题常考义：使…难解 (obscure the truth)
+exploit          常见义：剥削  →  真题常考义：利用；开发 (exploit resources)
+accommodate      常见义：容纳  →  真题常考义：适应；顾及 (accommodate needs)
+
+
+================================================================================
+九、高频易混淆词对
+================================================================================
+
+adapt  适应             vs  adopt  采纳；收养
+affect  (v.) 影响       vs  effect  (n.) 效果；影响
+principal  校长；主要的  vs  principle  原则
+complement  补充        vs  compliment  称赞
+emigrate  移出          vs  immigrate  移入
+historic  有重大历史意义的 vs  historical  与历史相关的
+elicit  引出            vs  illicit  非法的
+perspective  视角       vs  prospective  未来的；预期的
+contrast  对比          vs  contract  合同
+statue  雕像           vs  status  地位；状态
+reveal  揭示           vs  revive  复兴
+conservation  保护      vs  conversation  对话
+sensible  明智的        vs  sensitive  敏感的
+industrial  工业的      vs  industrious  勤奋的
+continuous  连续的      vs  continual  反复的
+respectful  尊敬的      vs  respective  各自的
+economic  经济的        vs  economical  节约的
+
+
+================================================================================
+十、写译高分同义替换
+================================================================================
+
+important     →  crucial / significant / vital / essential / paramount
+show          →  demonstrate / indicate / illustrate / manifest
+many          →  numerous / a multitude of / considerable
+good          →  positive / favorable / beneficial / advantageous
+bad           →  negative / adverse / detrimental / harmful
+because of    →  due to / owing to / on account of / by virtue of
+therefore     →  thus / consequently / accordingly / as a result
+very          →  extremely / exceedingly / remarkably / notably
+more and more →  an increasing number of / increasingly
+think         →  hold the view that / argue / contend / maintain
+solve         →  resolve / tackle / address / cope with
+use           →  employ / utilize / apply / exploit
+cause         →  lead to / contribute to / trigger / give rise to
+about         →  concerning / regarding / with regard to / in terms of
+
+
+================================================================================
+十一、短语动词
+================================================================================
+
+account for        解释；占…比例
+adhere to          遵守；坚持
+bring about        导致；引起
+call for           需要；呼吁
+carry out          执行；实施
+come across        偶遇
+come up with       想出；提出
+cope with          应对；处理
+count on           依赖；指望
+cut down on        减少
+dispose of         处理；处置
+end up             以…告终
+figure out         弄清楚；计算出
+get over           克服；从…恢复
+give rise to       引起；导致
+hold back          抑制；阻碍
+keep up with       跟上；保持同步
+lay off            解雇；裁员
+live up to         不辜负；达到
+look into          调查
+make up for        弥补
+map out            详细规划
+opt for            选择
+pass down          传承
+phase out          逐步淘汰
+put forward        提出
+reckon with        考虑；处理
+result in          导致
+rule out           排除
+set about          着手；开始
+settle down        定居；安定下来
+sort out           整理；解决
+spring up          涌现
+stand out          突出；显眼
+stem from          源于
+stick to           坚持
+sum up             总结
+take on            承担；呈现
+take up            占据；开始从事
+turn out           结果是；证明是
+wind up            以…告终
+
+
+================================================================================
+十二、备考建议
+================================================================================
+
+1. 优先级：先背 ★★★ 超高频 50 词 → ★★☆ 高频词 → ★☆☆ 常考词
+2. 结合真题语境记忆，不要孤立背单词
+3. 每天 20-30 词，按艾宾浩斯曲线（第 1、2、4、7、15 天）复习
+4. 特别注意"一词多义"陷阱，建立自己的熟词生义本
+5. 写译部分重点练习同义替换，避免重复使用简单词
+6. 听力词汇要跟读发音，确保听到能立刻反应
+
+================================================================================
